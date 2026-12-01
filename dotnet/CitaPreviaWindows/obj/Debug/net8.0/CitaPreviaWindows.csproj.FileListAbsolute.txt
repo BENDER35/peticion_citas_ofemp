@@ -1,0 +1,14 @@
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.AssemblyInfoInputs.cache
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.AssemblyInfo.cs
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/bin/Debug/net8.0/CitaPreviaWindows
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/bin/Debug/net8.0/CitaPreviaWindows.deps.json
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/bin/Debug/net8.0/CitaPreviaWindows.runtimeconfig.json
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/bin/Debug/net8.0/CitaPreviaWindows.dll
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/bin/Debug/net8.0/CitaPreviaWindows.pdb
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.dll
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/refint/CitaPreviaWindows.dll
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.pdb
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/CitaPreviaWindows.genruntimeconfig.cache
+/home/bender/Descargas/peticion_citas_ofemp/dotnet/CitaPreviaWindows/obj/Debug/net8.0/ref/CitaPreviaWindows.dll
